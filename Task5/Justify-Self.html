@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>justify-self Example</title>
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      grid-auto-rows: 80px;
+      gap: 10px;
+
+      justify-items: center; /* default alignment for all items */
+    }
+
+    .box {
+      background: lightblue;
+      border: 1px solid blue;
+    }
+
+    .box2 {
+      justify-self: start; /* overrides container for this item only */
+    }
+
+    .box3 {
+      justify-self: start; /* different alignment */
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">A</div>
+    <div class="box box2">B</div>
+    <div class="box box3">C</div>
+  </div>
+</body>
+</html>

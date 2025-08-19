@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Auto Columns Example</title>
+  <style>
+    .container {
+      display: grid;
+      grid-template-rows: 100px 100px 100px; /* only 3 rows */
+      grid-auto-columns: 120px; /* auto-created columns will be 120px wide */
+      gap: 10px;
+    }
+
+    .item {
+      background: lightcoral;
+      border: 1px solid red;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Placed item 4 and 5 explicitly in column 3 (not defined initially) */
+    .item4 {
+      grid-column: 3;
+    }
+    .item5{
+        grid-column: 3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+    <div class="item item4">4</div> <!-- creates an auto column -->
+    <div class="item item5">5</div> <!-- creates an auto column -->
+
+  </div>
+</body>
+</html>
